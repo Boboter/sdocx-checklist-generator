@@ -20,7 +20,7 @@ The writer clones paragraph formatting records, adjusts UTF-16LE text lengths an
 
 ## Validation and limitations
 
-The original 40-item generated file was successfully imported by the user. The CLI reproduced that file byte for byte in the development environment. The included test command checks archive integrity and checksums for new inputs; it cannot test Samsung Notes itself. New titles, item counts, Unicode supplementary characters and other device/app versions have not all been tested in the app. This is a template patcher, not a general SDOCX serializer. Internal identifiers, timestamps, and other metadata are inherited from the template; import several generated notes cautiously and keep backups. Do not publish personal templates or generated notes. The original fixture is deliberately not included. No Samsung SDK or binaries are distributed. Unofficial, not affiliated with Samsung.
+The included test command checks archive integrity and checksums for new inputs; it cannot test Samsung Notes itself. New titles, item counts, Unicode supplementary characters and other device/app versions have not all been tested in the app. This is a template patcher, not a general SDOCX serializer. Internal identifiers, timestamps, and other metadata are inherited from the template; import several generated notes cautiously and keep backups. Do not publish personal templates or generated notes. The original fixture is deliberately not included. No Samsung SDK or binaries are distributed. Unofficial, not affiliated with Samsung.
 
 ```sh
 python -m unittest -v
